@@ -1,6 +1,7 @@
 </main>
-<footer class="wrap">
-  <small>Dano's Inn Walk-In Front Desk &amp; Cash Log — Local XAMPP Build</small>
-</footer>
+  <footer class="site-footer" role="contentinfo">
+    <span>Dano's Inn — Front Desk &amp; Cash Ledger</span>
+    <span>Batangas, Philippines · Local XAMPP Build</span>
+  </footer>
 </body>
 </html>
